@@ -1,20 +1,31 @@
-CFLAGS = -Wall -Wextra -g
+.SILENT :
 
-all: calculatrice
-	$(MAKE) clean
-	./calculatrice
+CFLAGS = -Wall -Wextra -g -Iheader
 
-calculatrice: main.o calcul.o menu.o
-	gcc main.o calcul.o menu.o -o calculatrice
+all: distributeur
+	rm -f main.o boissons.o caisse.o interface.o stats.o
+	./distributeur
+	rm -f distributeur
 
-main.o: main.c calcul.h
+distributeur: main.o boissons.o caisse.o interface.o stats.o
+	gcc main.o boissons.o caisse.o interface.o stats.o -o distributeur
+
+main.o: main.c header/boissons.h header/caisse.h header/interface.h header/stats.h
 	gcc $(CFLAGS) -c main.c -o main.o
 
-calcul.o: calcul.c calcul.h
-	gcc $(CFLAGS) -c calcul.c -o calcul.o
+boissons.o: source/boissons.c header/boissons.h
+	gcc $(CFLAGS) -c source/boissons.c -o boissons.o
 
-menu.o: menu.c menu.h calcul.h
-	gcc $(CFLAGS) -c menu.c -o menu.o
+caisse.o: source/caisse.c header/caisse.h
+	gcc $(CFLAGS) -c source/caisse.c -o caisse.o
+
+interface.o: source/interface.c header/interface.h header/boissons.h header/caisse.h header/stats.h
+	gcc $(CFLAGS) -c source/interface.c -o interface.o
+
+stats.o: source/stats.c header/stats.h
+	gcc $(CFLAGS) -c source/stats.c -o stats.o
+
 clean:
-	rm -f main.o calcul.o menu.o
+	rm -f main.o boissons.o caisse.o interface.o stats.o distributeur
+
 .PHONY: all clean
