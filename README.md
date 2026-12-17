@@ -34,9 +34,8 @@ Tous les montants sont en centimes, dans des entiers (`120` pour 1,20 €).
 ## Compiler et utiliser
 
 ```bash
-make        # compile le programme
-./distributeur
-make clean  # supprime les fichiers générés
+make          # compile, lance le programme, puis supprime les fichiers générés à la fin
+make clean    # supprime les fichiers générés (utile si le programme a été coupé avec Ctrl+C)
 ```
 
 Compilation avec `gcc -Wall -Wextra`, sans avertissement. Pas de variable globale.
