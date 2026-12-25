@@ -1,5 +1,5 @@
 // Module 2 : Boissons
-// Responsable : Yomna (gitHub :n@yomnatns)
+// Responsable : Yomna (gitHub : @yomnatns)
 #ifndef BOISSONS_H
 #define BOISSONS_H
 
