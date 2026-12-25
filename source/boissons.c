@@ -1,6 +1,5 @@
 // Module 2 : Boissons
 // Responsable : Yomna (@yomnatns)
-// Ecrit avec l'aide d'une IA (Claude)
 
 #include <stdio.h>
 #include "boissons.h"
