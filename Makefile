@@ -3,9 +3,9 @@
 CFLAGS = -Wall -Wextra -g -Iheader
 
 all: distributeur
-	rm -f main.o boissons.o caisse.o interface.o stats.o
+	
+run: all
 	./distributeur
-	rm -f distributeur
 
 distributeur: main.o boissons.o caisse.o interface.o stats.o
 	gcc main.o boissons.o caisse.o interface.o stats.o -o distributeur
@@ -28,4 +28,4 @@ stats.o: source/stats.c header/stats.h
 clean:
 	rm -f main.o boissons.o caisse.o interface.o stats.o distributeur
 
-.PHONY: all clean
+.PHONY: all run clean
