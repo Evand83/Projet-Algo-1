@@ -202,3 +202,47 @@ Catalogue saisir_stock(Catalogue c)
 
     return c;
 }
+
+Distributeur boucle_principale(Distributeur d, int code_proprietaire)
+{
+    int choix;
+    int continuer;
+
+    continuer = 1;
+
+    while (continuer == 1)
+    {
+        printf("\n=== Distributeur de boissons chaudes ===\n");
+        catalogue_afficher_menu(d.catalogue);
+        printf("8 : etat de la caisse (proprietaire)\n");
+        printf("9 : menu proprietaire\n");
+        printf("Votre choix : ");
+        choix = saisir_entier(1, 9);
+
+        if (choix >= 1 && choix <= NB_BOISSONS)
+        {
+            d = faire_une_vente(d, choix);
+        }
+        else if (choix == 8)
+        {
+            if (demander_code(code_proprietaire) == 1)
+            {
+                caisse_afficher(d.caisse);
+            }
+        }
+        else if (choix == 9)
+        {
+            if (demander_code(code_proprietaire) == 1)
+            {
+                printf("Arret de la machine.\n");
+                continuer = 0;
+            }
+        }
+        else
+        {
+            printf("Ce choix n'existe pas.\n");
+        }
+    }
+
+    return d;
+}
