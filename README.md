@@ -59,6 +59,8 @@ Compilation avec `gcc -Wall -Wextra`, sans avertissement. Pas de variable global
 
 Planning réel : voir `docs/planning.md`.
 
+Nous avons utilisé l'IA (Claude) comme aide : README, relecture, et écriture d'une première version de certains blocs de modules Boissons et Statistiques, ensuite relue, commentée et intégrée par leur responsable (Yomna).
+
 ## Utilisation de l'IA
 
 Nous avons utilisé l'IA (Claude) pour : l'aide au README, relecture.
