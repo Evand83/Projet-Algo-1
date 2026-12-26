@@ -17,4 +17,15 @@ int saisir_code_proprietaire(void);
 // Demande le code. Renvoie 1 s'il est bon, 0 sinon 
 int demander_code(int code_proprietaire);
 
+//Toutes les donnees de la machine, regroupees dans une seule structure 
+typedef struct
+{
+    Caisse caisse;
+    Catalogue catalogue;
+    Stats stats;
+} Distributeur;
+
+//Vente de la boisson numero 'numero' (de 1 a 5) : paiement piece par piece,
+//rendu de monnaie ou remboursement. Renvoie le distributeur mis a jour 
+Distributeur faire_une_vente(Distributeur d, int numero);
 #endif
