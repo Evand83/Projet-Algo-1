@@ -186,3 +186,19 @@ Distributeur faire_une_vente(Distributeur d, int numero)
 
     return d;
 }
+
+Catalogue saisir_stock(Catalogue c)
+{
+    int i;
+    int quantite;
+
+    printf("--- Stock de depart des boissons ---\n");
+    for (i = 1; i <= NB_BOISSONS; i++)
+    {
+        printf("Nombre de %s (0 a 100) : ", c.boissons[i - 1].nom);
+        quantite = saisir_entier(0, 100);
+        c = catalogue_reapprovisionner(c, i, quantite);
+    }
+
+    return c;
+}

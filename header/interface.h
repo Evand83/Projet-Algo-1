@@ -28,4 +28,8 @@ typedef struct
 //Vente de la boisson numero 'numero' (de 1 a 5) : paiement piece par piece,
 //rendu de monnaie ou remboursement. Renvoie le distributeur mis a jour 
 Distributeur faire_une_vente(Distributeur d, int numero);
+
+// Demande le stock de depart de chaque boisson et renvoie le catalogue mis a jour 
+Catalogue saisir_stock(Catalogue c);
+
 #endif
