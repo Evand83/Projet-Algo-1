@@ -3,7 +3,7 @@
 
 #include <stdio.h>
 #include "boissons.h"
-
+ 
 void afficher_prix(int centimes) {
     // 105 / 100 = 1 euro et 105 % 100 = 5 centimes doit renvoyer  1,05
     printf("%d,%02d EUR", centimes / 100, centimes % 100);
