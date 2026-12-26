@@ -1,8 +1,7 @@
-/* Module 3 : Interface - responsable : Evan */
 #include <stdio.h>
 #include "interface.h"
 
-/* Affiche un montant en centimes sous la forme 1,20 EUR */
+// Affiche un montant en centimes sous la forme 1,20 EUR 
 static void afficher_montant(int centimes)
 {
     printf("%d,%02d EUR", centimes / 100, centimes % 100);
@@ -20,10 +19,10 @@ int saisir_entier(int min, int max)
 
         if (resultat == EOF)
         {
-            return min;   // plus rien a lire : on sort pour ne pas boucler a l'infini //
+            return min;   // plus rien a lire : on sort pour ne pas boucler a l'infini 
         }
 
-        // On vide le reste de la ligne tapee (par exemple les lettres) //
+        // On vide le reste de la ligne tapee (par exemple les lettres) 
         c = getchar();
         while (c != '\n' && c != EOF)
         {
