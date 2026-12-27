@@ -63,5 +63,6 @@ Planning réel : voir `docs/planning.md`.
 
 Nous avons utilisé l'IA (Claude) pour : l'aide au README, relecture.
 Nous avons utilisé l'IA (Claude) comme aide : Ecriture d'une première version de certains blocs de modules Boissons et Statistiques, ensuite relue,refait,commentée et intégrée par leur responsable (Yomna).
+Utiliser l'IA pour l'utilisation correcte des conventions en Markdown.
 
-Chaque membre est capable d'expliquer le code de son module.
+Chaque membre est capable d'expliquer le code de son module et celui des autres membres.
