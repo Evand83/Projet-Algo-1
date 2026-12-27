@@ -66,7 +66,7 @@ Planning réel : voir `docs/planning.md`.
 Nous avons utilisé l'IA (Claude) comme aide :
 - **Calie (Caisse)** : écriture d'une première version de certains blocs, puis testée et relue par son responsable. Explications des notions de C utilisées.
 - **Yomna (Boissons et Statistiques)** : écriture d'une première version de certains blocs, ensuite relue, refaite, commentée et intégrée par leur responsable.
-- **Evan (Interface)** : *à compléter*.
+- **Evan (Interface)** : écriture d'une première version de certaines fonctions, ensuite testée, corrigée et commentée par son responsable. Explications ligne par ligne du code..
 - **Toute l'équipe** : aide sur Git et GitHub, Makefile, modèles de README, de CHANGELOG et de planning.
 
 Utiliser l'IA pour l'utilisation correcte des conventions en Markdown.
