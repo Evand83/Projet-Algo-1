@@ -34,8 +34,10 @@ Tous les montants sont en centimes, dans des entiers (`120` pour 1,20 €).
 ## Compiler et utiliser
 
 ```bash
-make          # compile, lance le programme, puis supprime les fichiers générés à la fin
-make clean    # supprime les fichiers générés (utile si le programme a été coupé avec Ctrl+C)
+make          # compile le programme (crée l'exécutable distributeur)
+./distributeur   # lance le distributeur
+make run      # compile puis lance (raccourci)
+make clean    # supprime les fichiers générés
 ```
 
 Compilation avec `gcc -Wall -Wextra`, sans avertissement. Pas de variable globale.
@@ -53,7 +55,7 @@ Compilation avec `gcc -Wall -Wextra`, sans avertissement. Pas de variable global
 |---|---|---|
 | Mer. 16/12 | Équipe et responsable des envois déclarés | OK |
 | Ven. 18/12 | Jalon 1 : dépôt, README, 4 fichiers `.h`, issues | OK |
-| Dim. 27/12 | Jalon 2 : version étiquetée qui compile et fait une vente complète | |
+| Dim. 27/12 | Jalon 2 : version étiquetée qui compile et fait une vente complète (v0.2) | OK |
 | Dim. 03/01 | Rendu final : v1.0 (au minimum), code, rapport, diaporama | |
 | Lun. 04/01 | Soutenance | |
 
@@ -61,8 +63,12 @@ Planning réel : voir `docs/planning.md`.
 
 ## Utilisation de l'IA
 
-Nous avons utilisé l'IA (Claude) pour : l'aide au README, relecture.
-Nous avons utilisé l'IA (Claude) comme aide : Ecriture d'une première version de certains blocs de modules Boissons et Statistiques, ensuite relue,refait,commentée et intégrée par leur responsable (Yomna).
+Nous avons utilisé l'IA (Claude) comme aide :
+- **Calie (Caisse)** : écriture d'une première version de certains blocs, puis testée et relue par son responsable. Explications des notions de C utilisées.
+- **Yomna (Boissons et Statistiques)** : écriture d'une première version de certains blocs, ensuite relue, refaite, commentée et intégrée par leur responsable.
+- **Evan (Interface)** : *à compléter*.
+- **Toute l'équipe** : aide sur Git et GitHub, Makefile, modèles de README, de CHANGELOG et de planning.
+
 Utiliser l'IA pour l'utilisation correcte des conventions en Markdown.
 
 Chaque membre est capable d'expliquer le code de son module et celui des autres membres.
