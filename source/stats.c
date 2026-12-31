@@ -61,7 +61,7 @@ int stats_recette_semaine(Stats s, Catalogue c) {
 void stats_afficher_bilan_jour(Stats s, Catalogue c) {
     int b;
 
-    printf("--- Bilan du jour %d ---\n", s.jour + 1);
+    printf("Bilan du jour %d\n", s.jour + 1);
     for (b = 0; b < NB_BOISSONS; b++) {
         printf("%s : %d\n", c.boissons[b].nom, s.ventes[s.jour][b]);
     }
@@ -74,14 +74,14 @@ void stats_afficher_bilan_semaine(Stats s, Catalogue c) {
     int j;
     int b;
 
-    printf("--- Bilan de la semaine ---\n");
+    printf("Bilan de la semaine\n");
 
     // Ligne de titre : J1 a J7 puis le total
     printf("%-12s", "Boisson");  // %-12s : texte aligne a gauche sur 12 colonnes
     for (j = 0; j < NB_JOURS; j++) {
         printf("  J%d", j + 1);
     }
-    printf("  ---Total----\n");
+    printf("Total\n");
 
     // ligne par boisson
     for (b = 0; b < NB_BOISSONS; b++) {
