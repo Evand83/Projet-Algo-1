@@ -81,7 +81,7 @@ void stats_afficher_bilan_semaine(Stats s, Catalogue c) {
     for (j = 0; j < NB_JOURS; j++) {
         printf("  J%d", j + 1);
     }
-    printf("Total\n");
+    printf("  Total\n");
 
     // ligne par boisson
     for (b = 0; b < NB_BOISSONS; b++) {
