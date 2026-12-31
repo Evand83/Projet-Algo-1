@@ -69,6 +69,4 @@ Nous avons utilisé l'IA (Claude) comme aide :
 - **Evan (Interface)** : écriture d'une première version de certaines fonctions, ensuite testée, corrigée et commentée par son responsable. Explications ligne par ligne du code..
 - **Toute l'équipe** : aide sur Git et GitHub, Makefile, modèles de README, de CHANGELOG et de planning.
 
-Utiliser l'IA pour l'utilisation correcte des conventions en Markdown.
-
 Chaque membre est capable d'expliquer le code de son module et celui des autres membres.
