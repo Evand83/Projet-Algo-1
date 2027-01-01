@@ -35,4 +35,10 @@ Catalogue saisir_stock(Catalogue c);
 //Boucle principale : affiche le menu et traite les choix, jusqu'a l'arret par le proprietaire 
 Distributeur boucle_principale(Distributeur d, int code_proprietaire);
 
+Distributeur reapprovisionner(Distributeur d);
+
+Distributeur cloturer_journee(Distributeur d);
+
+int saisir_action_proprietaire(void);
+
 #endif

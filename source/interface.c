@@ -203,6 +203,53 @@ Catalogue saisir_stock(Catalogue c)
     return c;
 }
 
+Distributeur reapprovisionner(Distributeur d)
+{
+    int i;
+    int numero;
+    int quantite;
+
+    printf("--- Reapprovisionnement ---\n");
+    for (i = 1; i <= NB_BOISSONS; i++) {
+        printf("  %d : %s (stock : %d)\n", i,
+               d.catalogue.boissons[i - 1].nom,
+               d.catalogue.boissons[i - 1].stock);
+    }
+    printf("Numero de la boisson (1 a %d) : ", NB_BOISSONS);
+    numero = saisir_entier(1, NB_BOISSONS);
+    printf("Quantite a ajouter (0 a 100) : ");
+    quantite = saisir_entier(0, 100);
+    d.catalogue = catalogue_reapprovisionner(d.catalogue, numero, quantite);
+    printf("Stock mis a jour.\n");
+    return d;
+}
+
+Distributeur cloturer_journee(Distributeur d)
+{
+    printf("--- Cloture de la journee ---\n");
+    stats_afficher_bilan_jour(d.stats, d.catalogue);
+    if (d.stats.jour == NB_JOURS - 1) {
+        printf("Fin de la semaine :\n");
+        stats_afficher_bilan_semaine(d.stats, d.catalogue);
+    }
+    d.stats = stats_cloturer_journee(d.stats);
+    printf("Journee cloturee.\n");
+    return d;
+}
+
+int saisir_action_proprietaire(void)
+{
+    printf("\n--- Menu proprietaire ---\n");
+    printf("1 : reapprovisionner une boisson\n");
+    printf("2 : bilan du jour\n");
+    printf("3 : bilan de la semaine\n");
+    printf("4 : cloturer la journee\n");
+    printf("5 : arreter la machine\n");
+    printf("0 : retour au menu des clients\n");
+    printf("Votre choix : ");
+    return saisir_entier(0, 5);
+}
+
 Distributeur boucle_principale(Distributeur d, int code_proprietaire)
 {
     int choix;
