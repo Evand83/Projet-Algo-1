@@ -36,9 +36,6 @@ int caisse_total(Caisse c);
 // Calcule le rendu de monnaie avec les pièces présentes en caisse
 ResultatRendu caisse_rendre_monnaie(Caisse c, int montant);
 
-// Retourne la caisse après avoir retiré les pièces données
-Caisse caisse_retirer_pieces(Caisse c, Caisse pieces);
-
 // Affiche l'état de la caisse 
 void caisse_afficher(Caisse c);
 
