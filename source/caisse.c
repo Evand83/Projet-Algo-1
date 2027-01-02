@@ -98,20 +98,6 @@ ResultatRendu caisse_rendre_monnaie(Caisse c, int montant)
     return res;
 }
 
-// Retirer pièces caisse
-Caisse caisse_retirer_pieces(Caisse c, Caisse pieces)
-{
-    int i;
-
-    for (i = 0; i < NB_PIECES; i++) {
-        c.nb_pieces[i] -= pieces.nb_pieces[i];
-        if (c.nb_pieces[i] < 0) {
-            c.nb_pieces[i] = 0;
-        }
-    }
-    return c;
-}
-
 // Afficher l'état de la caisse
 void caisse_afficher(Caisse c)
 {
