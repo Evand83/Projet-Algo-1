@@ -70,6 +70,28 @@ void stats_afficher_bilan_jour(Stats s, Catalogue c) {
     printf("\n");
 }
 
+int stats_boisson_plus_vendue(Stats s) {
+    int b;
+    int j;
+    int meilleure = 0;   // numero de la meilleure boisson
+    int maximum = 0;     // son nombre de ventes
+
+    for (b = 0; b < NB_BOISSONS; b++) {
+        int total = 0;
+
+        // ventes de la boisson b sur les 7 jours
+        for (j = 0; j < NB_JOURS; j++) {
+            total += s.ventes[j][b];
+        }
+        // nouveau maximum : on retient cette boisson
+        if (total > maximum) {
+            maximum = total;
+            meilleure = b + 1;
+        }
+    }
+    return meilleure;
+}
+
 void stats_afficher_bilan_semaine(Stats s, Catalogue c) {
     int j;
     int b;
@@ -98,4 +120,9 @@ void stats_afficher_bilan_semaine(Stats s, Catalogue c) {
     printf("Recette de la semaine : ");
     afficher_prix(stats_recette_semaine(s, c));
     printf("\n");
+
+    int meilleure = stats_boisson_plus_vendue(s);
+    if (meilleure > 0) {
+        printf("Boisson la plus vendue : %s\n", c.boissons[meilleure - 1].nom);
+    }
 }

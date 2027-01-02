@@ -35,4 +35,7 @@ void stats_afficher_bilan_jour(Stats s, Catalogue c);
 // Affiche le tableau des ventes et la recette de la semaine
 void stats_afficher_bilan_semaine(Stats s, Catalogue c);
 
+// Numero (1 a 5) de la boisson la plus vendue de la semaine, 0 si aucune vente
+int stats_boisson_plus_vendue(Stats s);
+
 #endif
