@@ -1,3 +1,6 @@
+// Module 1 : Caisse
+// Responsable : Calie (GitHub : @calie83)
+
 #ifndef CAISSE_H
 #define CAISSE_H
 

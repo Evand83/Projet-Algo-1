@@ -1,3 +1,6 @@
+// Module 1 : Caisse
+// Responsable : Calie (GitHub : @calie83)
+
 #include <stdio.h>
 #include "caisse.h"
 
@@ -7,10 +10,11 @@ static void afficher_montant(int centimes)
     printf("%d,%02d EUR", centimes / 100, centimes % 100);
 }
 
+// Déterminer la valeur d'une pièce
 int valeur_piece(int indice)
 {
     switch (indice) {
-        case 0: return 200; // les return remplace les break
+        case 0: return 200; 
         case 1: return 100;
         case 2: return 50;
         case 3: return 20;
@@ -18,8 +22,10 @@ int valeur_piece(int indice)
         case 5: return 5;
         default: return 0;
     }
+// return car termine directement la fonction et renvoie valeur
 }
 
+// Initialisation caisse
 Caisse caisse_init(void)
 {
     Caisse c;
@@ -31,14 +37,16 @@ Caisse caisse_init(void)
     return c;
 }
 
+// Ajouter pièces caisse
 Caisse caisse_ajouter_piece(Caisse c, int indice, int quantite)
 {
     if (indice >= 0 && indice < NB_PIECES && quantite > 0) {
-        c.nb_pieces[indice] += quantite;
+        c.nb_pieces[indice] += quantite; // ajoute la quantité au nb pièces déjà présentes
     }
     return c;
 }
 
+// Calculer le montant total de la caisse
 int caisse_total(Caisse c)
 {
     int i;
@@ -50,6 +58,7 @@ int caisse_total(Caisse c)
     return total;
 }
 
+// Rendre la monnaie
 ResultatRendu caisse_rendre_monnaie(Caisse c, int montant)
 {
     ResultatRendu res;
@@ -60,6 +69,7 @@ ResultatRendu caisse_rendre_monnaie(Caisse c, int montant)
     res.caisse = c;
     res.rendu = caisse_init();
 
+    // Vérification du montant
     if (montant < 0) {
         return res;
     }
@@ -88,6 +98,7 @@ ResultatRendu caisse_rendre_monnaie(Caisse c, int montant)
     return res;
 }
 
+// Retirer pièces caisse
 Caisse caisse_retirer_pieces(Caisse c, Caisse pieces)
 {
     int i;
@@ -101,6 +112,7 @@ Caisse caisse_retirer_pieces(Caisse c, Caisse pieces)
     return c;
 }
 
+// Afficher l'état de la caisse
 void caisse_afficher(Caisse c)
 {
     int i;
