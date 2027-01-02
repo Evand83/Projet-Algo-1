@@ -11,11 +11,15 @@
 - Soutenance : qui présente quoi, vidéo de secours
 
 ## Décisions
-- à compléter
+- La `v1.0` doit être prête le vendredi 01/01
+- Chacun termine ce qui manque dans son module et écrit sa fiche
+- Le rapport et le diaporama sont faits à trois
+- À la soutenance, chacun présente son module
+- Une vidéo de secours de la démonstration sera enregistrée par Evan
 
 ## Actions
 | Qui | Quoi | Pour quand |
 |---|---|---|
-| Calie | à compléter | |
-| Evan | à compléter | |
-| Yomna | à compléter | |
+| Calie | Etat de la caisse (choix 8), fiche module Caisse | 01/01 |
+| Evan | Menu propriétaire, code du choix 8, publication de la `v1.0` | 01/01 |
+| Yomna | Bilans du jour et de la semaine, fiches des modules Boissons et Statistiques | 01/01 |
